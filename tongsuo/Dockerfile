@@ -1,7 +1,7 @@
 FROM debian:trixie-slim AS builder
 ARG TARGETARCH
 
-ARG NGINX_VERSION=1.31.9
+ARG NGINX_VERSION=1.31.11
 ENV NGINX_VERSION=${NGINX_VERSION}
 
 WORKDIR /data/builder/debuild

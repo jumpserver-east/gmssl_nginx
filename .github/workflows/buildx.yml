@@ -4,7 +4,7 @@ on:
       version:
         description: 'Nginx release version (updates latest)'
         required: true
-        default: 'v1.31.9'
+        default: 'v1.31.11'
   push:
     # branches:
       # - master
